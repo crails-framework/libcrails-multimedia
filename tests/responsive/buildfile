@@ -1,0 +1,3 @@
+import libs += libcrails-multimedia%lib{crails-multimedia}
+
+exe{driver}: {hxx ixx txx cxx}{**} $libs testscript{**}

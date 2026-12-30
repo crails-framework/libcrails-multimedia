@@ -20,7 +20,7 @@ namespace Crails
 
     AudioFile as_format(Format) const;
   private:
-    void convert(const std::string& extension, const std::string& mimetype, const std::string& codec);
+    void convert(const std::string& directory, const std::string& extension, const std::string& mimetype, const std::string& codec);
   };
 }
 
